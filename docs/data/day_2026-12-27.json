@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-27",
+ "date_label": "2026年12月27日",
+ "venues": [
+  {
+   "place": "中山",
+   "races": [
+    {
+     "race_id": "202606050801",
+     "rno": 1,
+     "name": "２歳未勝利",
+     "surface": "ダート",
+     "distance": 1200,
+     "file": "race_sim_202606050801.html"
+    },
+    {
+     "race_id": "202606050802",
+     "rno": 2,
+     "name": "２歳未勝利",
+     "surface": "ダート",
+     "distance": 1800,
+     "file": "race_sim_202606050802.html"
+    },
+    {
+     "race_id": "202606050803",
+     "rno": 3,
+     "name": "２歳未勝利",
+     "surface": "芝",
+     "distance": 1200,
+     "file": "race_sim_202606050803.html"
+    },
+    {
+     "race_id": "202606050804",
+     "rno": 4,
+     "name": "２歳１勝クラス",
+     "surface": "ダート",
+     "distance": 1200,
+     "file": "race_sim_202606050804.html"
+    },
+    {
+     "race_id": "202606050805",
+     "rno": 5,
+     "name": "２歳新馬",
+     "surface": "ダート",
+     "distance": 1800,
+     "file": "race_sim_202606050805.html"
+    },
+    {
+     "race_id": "202606050806",
+     "rno": 6,
+     "name": "２歳新馬",
+     "surface": "芝",
+     "distance": 2000,
+     "file": "race_sim_202606050806.html"
+    },
+    {
+     "race_id": "202606050807",
+     "rno": 7,
+     "name": "３歳以上１勝クラス",
+     "surface": "ダート",
+     "distance": 1200,
+     "file": "race_sim_202606050807.html"
+    },
+    {
+     "race_id": "202606050808",
+     "rno": 8,
+     "name": "ハッピーエンドC",
+     "surface": "ダート",
+     "distance": 1800,
+     "file": "race_sim_202606050808.html"
+    },
+    {
+     "race_id": "202606050809",
+     "rno": 9,
+     "name": "グッドラックHC",
+     "surface": "芝",
+     "distance": 2500,
+     "file": "race_sim_202606050809.html"
+    },
+    {
+     "race_id": "202606050810",
+     "rno": 10,
+     "name": "フェアウェルＳ",
+     "surface": "ダート",
+     "distance": 1200,
+     "file": "race_sim_202606050810.html"
+    },
+    {
+     "race_id": "202606050811",
+     "rno": 11,
+     "name": "有馬記念",
+     "surface": "芝",
+     "distance": 2500,
+     "file": "race_sim_202606050811.html"
+    },
+    {
+     "race_id": "202606050812",
+     "rno": 12,
+     "name": "２０２６ファイナルＳ",
+     "surface": "芝",
+     "distance": 1600,
+     "file": "race_sim_202606050812.html"
+    }
+   ]
+  },
+  {
+   "place": "阪神",
+   "races": [
+    {
+     "race_id": "202609050801",
+     "rno": 1,
+     "name": "２歳未勝利",
+     "surface": "ダート",
+     "distance": 1400,
+     "file": "race_sim_202609050801.html"
+    },
+    {
+     "race_id": "202609050802",
+     "rno": 2,
+     "name": "２歳未勝利",
+     "surface": "ダート",
+     "distance": 1800,
+     "file": "race_sim_202609050802.html"
+    },
+    {
+     "race_id": "202609050803",
+     "rno": 3,
+     "name": "２歳未勝利",
+     "surface": "芝",
+     "distance": 2000,
+     "file": "race_sim_202609050803.html"
+    },
+    {
+     "race_id": "202609050804",
+     "rno": 4,
+     "name": "２歳新馬",
+     "surface": "ダート",
+     "distance": 1800,
+     "file": "race_sim_202609050804.html"
+    },
+    {
+     "race_id": "202609050806",
+     "rno": 6,
+     "name": "２歳新馬",
+     "surface": "芝",
+     "distance": 1600,
+     "file": "race_sim_202609050806.html"
+    },
+    {
+     "race_id": "202609050807",
+     "rno": 7,
+     "name": "３歳以上１勝クラス",
+     "surface": "ダート",
+     "distance": 1400,
+     "file": "race_sim_202609050807.html"
+    },
+    {
+     "race_id": "202609050808",
+     "rno": 8,
+     "name": "３歳以上２勝クラス",
+     "surface": "芝",
+     "distance": 2000,
+     "file": "race_sim_202609050808.html"
+    },
+    {
+     "race_id": "202609050809",
+     "rno": 9,
+     "name": "フォーチュンC",
+     "surface": "芝",
+     "distance": 1600,
+     "file": "race_sim_202609050809.html"
+    },
+    {
+     "race_id": "202609050810",
+     "rno": 10,
+     "name": "サンクフルＳ",
+     "surface": "芝",
+     "distance": 2000,
+     "file": "race_sim_202609050810.html"
+    },
+    {
+     "race_id": "202609050811",
+     "rno": 11,
+     "name": "ギャラクシーＳ",
+     "surface": "ダート",
+     "distance": 1400,
+     "file": "race_sim_202609050811.html"
+    },
+    {
+     "race_id": "202609050812",
+     "rno": 12,
+     "name": "カウントダウンＳ",
+     "surface": "芝",
+     "distance": 1200,
+     "file": "race_sim_202609050812.html"
+    }
+   ]
+  }
+ ]
+}
